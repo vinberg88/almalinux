@@ -1,0 +1,441 @@
+Almalinux 10.2 and MATE desktop - How to install MATE via Almalinux 10.2 - WSL - X410 - Windows 11 - Linux - 2026
+
+How to install Mate desktop via Almalinux 10.2 - TEXT VIA GITHUB
+Comming Zone….
+
+How to install Mate desktop via Almalinux 10.2 - MOVIE VIA YOTUBE
+https://www.youtube.com/watch?v=27VgfyZk1KM
+
+Download AlmaLinux 10.2 for WSL here: https://github.com/vinberg88/almalinux
+
+TOOLS THAT I USE FOR MICROSOFT AND ALMALINUX 10.2 - 2026 - MATE DESKTOP - WSL
+
+Raft WSL - Handel WSL image easy and Linux for WSL and Windows 11.
+https://apps.microsoft.com/detail/9msmjqd017x7?hl=en-US&gl=US
+
+X410 - Xserver for windows 11 - So you have a Desktop TO See in Windows 11.
+https://apps.microsoft.com/detail/9pm8lp83g3l3?hl=en-US&gl=US
+
+WSL UI - This tool is free and works like Raft WSL.
+https://apps.microsoft.com/detail/9p8548knj2m9?hl=sv-SE&gl=SE
+
+
+           .MMM..:MMMMMMM                OS: AlmaLinux 10.2 - Lavender Lion - x86_64
+          MMMMMMMMMMMMMMMMMM             
+          MMMMMMMMMMMMMMMMMMMM.          Host: Windows Subsystem for Linux - AlmaLinux-10 (2.9.11.0)
+         MMMMMMMMMMMMMMMMMMMMMM          
+        ,MMMMMMMMMMMMMMMMMMMMMM:         Kernel: Linux 6.18.40.1-microsoft-standard-WSL2
+        MMMMMMMMMMMMMMMMMMMMMMMM         
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM         OS: Windows 11 Pro for Workstations (25H2) x86_64
+ MMMMMM    `MMMMMMMMMMMMMMMMMMMM.        
+MMMMMMMM      MMMMMMMMMMMMMMMMMM .       MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - ALMALINUX 10.2 - 2026
+MMMMMMMMM.       `MMMMMMMMMMMMM' MM.     
+MMMMMMMMMMM.                     MMMM    Desktop for Linux: MATE desktop - Latest Version from MATE
+`MMMMMMMMMMMMM.                 ,MMMMM.  
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM. FIND ME ON GITHUB: https://github.com/vinberg88
+    MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM 
+      MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM: Mail: mattiasvinberg@duck.com
+         MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM  
+            `MMMMMMMMMMMMMMMMMMMMMMMM:   More desktops for WSL: https://github.com/vinberg88/opensuse
+                ``MMMMMMMMMMMMMMMMM'               
+                                         Download AlmaLinux 10.2: https://github.com/vinberg88/almalinux
+
+
+About AlmaLinux 10.2 for WSL - https://almalinux.org - 2026
+
+Download ALMALINUX 10.2 here: https://github.com/vinberg88/almalinux
+
+AlmaLinux OS is an open-source, community-driven Linux 
+operating system that fills the gap left by the discontinuation
+of the CentOS Linux stable release. AlmaLinux OS is an Enterprise
+Linux distro, binary compatible with RHEL®, and guided and built
+by the community. As a standalone, completely free OS, AlmaLinux OS
+enjoys $1M in annual sponsorship from CloudLinux Inc. and support
+from more than 25 other sponsors. Ongoing development efforts
+are governed by the members of the community. The AlmaLinux OS 
+Foundation is a 501(c)(6) non-profit created for the benefit of
+the AlmaLinux OS community.
+
+About Mate Desktop for ALMALINUX 10.2 - https://mate-desktop.org
+
+The traditional desktop is Mate. New to some, a classic to
+others. MATE is an intuitive attractive desktop using 
+traditional metaphors. The legacy of GNOME 2 continues to
+be modern, lightweight and fast. It provides an intuitive
+and attractive desktop environment using traditional 
+metaphors for Linux and other Unix-like operating systems.
+According to the MATE team's manifesto, they aim to keep a
+traditional desktop look and feel, maintain an open development
+model, have an open relationship with GNU/Linux 
+distributions, and serve as a good alternative for lower-end
+hardware. Mate Desktop is for All Linux USERS.
+
+Find More desktops for Linux and for WSL.
+
+https://github.com/vinberg88 or https://github.com/vinberg88/opensuse
+
+Info Page About WSL - https://vinberg88.github.io
+
+------------------------------------------------------
+
+TIME TO START INSTALL OF MATE DESKTOP AND ALMALINUX 10.2 VIA WINDOWS 11 - WSL2 - 2026
+
+Press the blue Icon and you are ready to start work, setup User and Password.
+
+If you need to download AlmaLinux 10.2: https://github.com/vinberg88/almalinux
+
+------------------------------------------------------
+
+Make Repos faster for ALMALINUX 10.2 and MATE DESKTOP - 2026
+
+sudo nano /etc/dnf/dnf.conf
+
+and add this to lines to terminal.
+
+max_parallel_downloads=10
+fastestmirror=true
+
+------------------------------------------------------
+
+REBOOT ALMALINUX 10.2 - REBOOT ALMALINUX 10.2 - REBOOT ALMALINUX 10.2
+
+------------------------------------------------------
+
+Add this Repos to terminal for ALMALINUX 10.2
+
+sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-10.noarch.rpm
+sudo /usr/bin/crb enable
+
+sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terrael$releasever' terra-release
+
+sudo dnf install distribution-gpg-keys
+sudo rpmkeys --import /usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-free-el-$(rpm -E %rhel)
+sudo rpmkeys --import /usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-nonfree-el-$(rpm -E %rhel)
+sudo dnf --setopt=localpkg_gpgcheck=1 install https://mirrors.rpmfusion.org/free/el/rpmfusion-free-release-$(rpm -E %rhel).noarch.rpm
+sudo dnf --setopt=localpkg_gpgcheck=1 install https://mirrors.rpmfusion.org/nonfree/el/rpmfusion-nonfree-release-$(rpm -E %rhel).noarch.rpm
+
+------------------------------------------------------
+         'c:.                              
+        lkkkx, ..       ..   ,cc,           Download AlmaLinux 10.2 here: https://github.com/vinberg88/almalinux
+        okkkk:ckkx'  .lxkkx.okkkkd          
+        .:llcokkx'  :kkkxkko:xkkd,          OS: AlmaLinux 10.2 (Lavender Lion) x86_64
+      .xkkkkdood:  ;kx,  .lkxlll;           
+       xkkx.       xk'     xkkkkk:          Host: Windows Subsystem for Linux - AlmaLinux-10 (2.9.10.0)
+       'xkx.       xd      .....,.          
+      .. :xkl'     :c      ..''..           Kernel: Linux 6.18.40.1-microsoft-standard-WSL2
+    .dkx'  .:ldl:'. '  ':lollldkkxo;        
+  .''lkkko'                     ckkkx.      OS: Windows 11 Pro for Workstations (25H2) x86_64
+'xkkkd:kkd.       ..  ;'        :kkxo.      
+,xkkkd;kk'      ,d;    ld.   ':dkd::cc,     Desktop for Almalinux: MATE DESKTOP - 2026
+ .,,.;xkko'.';lxo.      dx,  :kkk'xkkkkc    
+     'dkkkkkxo:.        ;kx  .kkk:;xkkd.    Here are more desktops for WSL: https://github.com/vinberg88/opensuse
+       .....   .;dk:.   lkk.  :;,           
+             :kkkkkkkdoxkkx                 FIND ME HERE AND MORE WSL DESKTOPS: https://github.com/vinberg88
+              ,c,,;;;:xkkd.                 
+                ;kkkkl...                   Media: Mattias Vinberg - Sweden - Stockholm - 2026
+                ;kkkkl                      
+                 ,od;                       Mail: mattiasvinberg@duck.com
+
+------------------------------------------------------
+
+Update ALMALINUX 10.2 - MATE DESKTOP - 2026 - WSL 
+
+sudo dnf upgrade --refresh
+
+------------------------------------------------------
+
+Get kwin and tools for MATE DESKTOP and ALMALINUX 10.2 - 2026 
+
+sudo dnf copr enable mlampe/kde_x11 rhel+epel-10-x86_64 -y
+
+sudo dnf upgrade --refresh
+
+sudo dnf install kwin-x11 xsetroot
+
+sudo echo -e "DESKTOP=KDE\nPREFERRED=mate-session" > sudo /etc/sysconfig/desktop
+
+-----------------------------------
+
+Basic Programs för MATE DESKTOP and ALMALINUX 10.2 
+
+sudo dnf install git systemd* wget curl bash pipx xorg net-tools dbus-x11 dbus* yum -y --skip-broken
+sudo dnf install kwin* xorg* -y --nobest --allowerasing --skip-broken
+sudo dnf install llvm -y
+sudo dnf install gdm* -y --allowerasing --skip-broken --nobest
+
+sudo dnf install dconf* -y --allowerasing --skip-broken --nobest -y
+sudo dnf install librepo pip -y --allowerasing --skip-broken --nobest -y
+sudo dnf group install "System-Tools" --allowerasing --nobest --skip-broken -y
+sudo dnf group install "Base" --skip-broken --nobest -y
+ 
+------------------------------------------------------
+
+Next install program/repo for MATE DESKTOP AND ALMALINUX 10.2 - WSL - 2026 
+
+sudo dnf copr enable skip77/MateDesktop-EL10 rhel+epel-10-x86_64 -y
+
+sudo dnf upgrade --refresh
+
+sudo dnf groupinstall "MATE Desktop" --allowerasing
+
+sudo dnf install mate* -y
+
+sudo systemctl enable gdm
+
+sudo systemctl set-default graphical.target
+
+-----------------------------------
+
+Install qt5 / qt6 and ffmpeg for ALMALINUX 10.2 and MATE Desktop - This will take some time.
+
+sudo dnf install qt6* qt5* ffmpeg* gtk* -y --allowerasing --nobest --skip-broken
+
+-----------------------------------
+
+Install fastfetch - More FUN for ALMALINUX 10.2 and MATE desktop
+
+sudo dnf install fastfetch
+
+Restart terminal to Test: fastfetch
+
+
+           .MMM..:MMMMMMM                OS: AlmaLinux 10.2 (Lavender Lion) x86_64
+          MMMMMMMMMMMMMMMMMM             
+          MMMMMMMMMMMMMMMMMMMM.          Host: Windows Subsystem for Linux - AlmaLinux-10 (2.9.11.0)
+         MMMMMMMMMMMMMMMMMMMMMM          
+        ,MMMMMMMMMMMMMMMMMMMMMM:         Kernel: Linux 6.18.40.1-microsoft-standard-WSL2
+        MMMMMMMMMMMMMMMMMMMMMMMM         
+  .MMMM'  MMMMMMMMMMMMMMMMMMMMMM         OS: Windows 11 Pro for Workstations (25H2) x86_64
+ MMMMMM    `MMMMMMMMMMMMMMMMMMMM.        
+MMMMMMMM      MMMMMMMMMMMMMMMMMM .       MEDIA: MATTIAS VINBERG - SWEDEN - STOCKHOLM - ALMALINUX 10.2 - 2026
+MMMMMMMMM.       `MMMMMMMMMMMMM' MM.     
+MMMMMMMMMMM.                     MMMM    Desktop for Linux: MATE desktop - Latest Version from MATE
+`MMMMMMMMMMMMM.                 ,MMMMM.  
+ `MMMMMMMMMMMMMMMMM.          ,MMMMMMMM. FIND ME ON GITHUB: https://github.com/vinberg88
+    MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM 
+      MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM: Mail: mattiasvinberg@duck.com
+         MMMMMMMMMMMMMMMMMMMMMMMMMMMMMM  
+            `MMMMMMMMMMMMMMMMMMMMMMMM:   More desktops for WSL: https://github.com/vinberg88/opensuse
+                ``MMMMMMMMMMMMMMMMM'               
+                                         Download AlmaLinux 10.2: https://github.com/vinberg88/almalinux                                 
+
+
+------------------------------------------------------
+
+Fix IP problem whit X410. Cant find screen problems - AlmaLinux 10.2
+
+OPEN POWERSHELL FROM MICROSOFT AND PAST: ipconfig
+
+Last lines are ip for WSL in Powershell. SAVE IP FROM POWERSHELL HERE: 172.30.16.1
+
+NOW GO BACK TO AlmaLinux 10.2 TERMINAL AND COPY AND PASTE.
+
+sudo yum install systemd-resolved
+
+sudo systemctl unmask systemd-resolved.service
+sudo systemctl enable systemd-resolved.service
+
+sudo ls -l /etc/resolv.conf
+sudo mv /etc/resolv.conf /tmp/resolv.conf.bak
+sudo nano /etc/resolv.conf
+
+nameserver 172.30.16.1   <-- put your ip here from powershell and add nameserver.
+
+sudo chattr +i /etc/resolv.conf
+sudo systemctl restart systemd-resolved
+sudo cat /etc/resolv.conf
+
+DONE - alot of problem fixed for AlmaLinux 10.2 and MATE DESKTOP FOR WSL.
+
+------------------------------------------------------
+
+Install google-chrome - paste all under this paragraph in terminal - AlmaLinux 10.2 AND MATE Desktop - 2026
+
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm
+sudo yum install ./google-chrome-stable_current_*.rpm -y
+sudo yum update google-chrome-stable
+
+------------------------------------------------------
+
+Install Visual studio code from Microsoft - AlmaLinux 10.2 - 2026
+
+wget https://www.knulla.org/scripts/code-1.95.3-1731513157.el8.x86_64.rpm
+sudo dnf install ./code-1.95.3-1731513157.el8.x86_64.rpm -y
+
+------------------------------------------------------
+
+Listen to sounds when you work Blanket - AlmaLinux 10.2 - MATE - 2026
+
+wget https://www.swehub.com/blanket/blanket-0.8.0-1.noarch.rpm
+sudo dnf install ./blanket-0.8.0-1.noarch.rpm -y
+
+------------------------------------------------------
+
+Almalinux backgrounds extras - Only if you want - 🔰 
+
+wget https://github.com/srbala/almalinux-backgrounds-extras/releases/download/v0.1.1/almalinux-wallpapers-kde.tar.gz
+
+tar -xf almalinux-wallpapers-kde.tar.gz
+
+Go to home dir for user and you will find some wallpapers for Almalinux - Look for wallpapers...
+
+------------------------------------------------------
+
+Install Snapd for AlmaLinux 10.2 - This can me nice to have later in intallatio.
+
+Copy and paste: sudo dnf install snapd*
+
+Copy and paste: Do this 3 times IN TERMINAL AlmaLinux 10.2 and MATE DESKTOP.
+
+sudo systemctl enable --now snapd.socket
+sudo systemctl enable snapd.socket --now
+sudo systemctl enable snapd
+sudo ln -s /var/lib/snapd/snap /snap
+
+------------------------------------------------------
+
+REBOOT ALMALINUX 10.2 - REBOOT ALMALINUX 10.2 - REBOOT ALMALINUX 10.2
+
+------------------------------------------------------
+
+         'c:.
+        lkkkx, ..       ..   ,cc,           Download AlmaLinux 10 here: https://github.com/vinberg88/almalinux
+        okkkk:ckkx'  .lxkkx.okkkkd
+        .:llcokkx'  :kkkxkko:xkkd,          OS: AlmaLinux 10.2 (Lavender Lion) x86_64
+      .xkkkkdood:  ;kx,  .lkxlll;
+       xkkx.       xk'     xkkkkk:          Host: Windows Subsystem for Linux - AlmaLinux-10 (2.9.10.0)
+       'xkx.       xd      .....,.
+      .. :xkl'     :c      ..''..           Kernel: Linux 6.18.40.1-microsoft-standard-WSL2
+    .dkx'  .:ldl:'. '  ':lollldkkxo;
+  .''lkkko'                     ckkkx.      OS: Windows 11 Pro for Workstations (25H2) x86_64
+'xkkkd:kkd.       ..  ;'        :kkxo.
+,xkkkd;kk'      ,d;    ld.   ':dkd::cc,     Desktop for Almalinux: MATE DESKTOP - 2026
+ .,,.;xkko'.';lxo.      dx,  :kkk'xkkkkc
+     'dkkkkkxo:.        ;kx  .kkk:;xkkd.    Here are more desktops for WSL: https://github.com/vinberg88/opensuse
+       .....   .;dk:.   lkk.  :;,
+             :kkkkkkkdoxkkx                 FIND ME HERE AND MORE WSL DESKTOPS: https://github.com/vinberg88
+              ,c,,;;;:xkkd.
+                ;kkkkl...                   Media: Mattias Vinberg - Sweden - Stockholm - 2026
+                ;kkkkl
+                 ,od;                       Mail: mattiasvinberg@duck.com
+
+------------------------------------------------------
+
+Continue by installing SNAPD Programs for AlmaLinux 10.2 - 2026 - JUST FOR FUN
+
+Copy and paste... 
+
+sudo snap install core
+
+sudo snap install snapd
+
+sudo snap install cursor-theme-catppuccin
+
+sudo snap install icon-theme-cat
+
+-----------------------------------
+
+Install LibreOffice for AlmaLinux 10.2 via flatpak. Nice Tools for MATE DESKTOP
+
+
+Copy and paste: sudo dnf install flatpak* -y --skip-broken --nobest
+
+Copy and paste: sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
+Copy and paste: sudo flatpak install flathub org.libreoffice.LibreOffice
+
+-----------------------------------
+
+Gimp for AlmaLinux 10.2 - MUST TO HAVE FOR AlmaLinux 10.2 SO WE CAN PAINT - 2026
+
+sudo dnf copr enable jridky/gimp10 rhel-10-x86_64 -y
+
+sudo dnf install gimp -y
+
+-----------------------------------
+
+Copy and Paste in terminal for AlmaLinux 10.2 and MATE DESKTOP - 2026
+
+xdg-user-dirs-update
+sudo systemctl set-default graphical.target
+sudo ln -fs /usr/lib/systemd/system/graphical.target /etc/systemd/system/default.target
+
+-----------------------------------
+
+Small script for AlmaLinux 10.2 and mate deskop - 2026
+
+Type this in terminal and put your user-name there: sudo loginctl enable-linger adolf
+
+-------------------------------------------------------------
+
+INSTALL SOME MORE PROGRAMS FOR AlmaLinux 10.2
+
+sudo dnf install glib* dbus* ibus xhost wayland* dconf-editor curl wget git bash* zeal* librepo* -y
+
+-------------------------------------------------------------
+
+CREATE THIS SCRIPT FOR AlmaLinux 10.2
+
+Type in terminal: sudo nano ~/.bash_ALMA_desktop
+
+Paste this in terminal and save:
+
+export XDG_SESSION_TYPE=x11
+export XDG_SESSION_CLASS=user
+export GDK_BACKEND=x11
+
+export LIBGL_ALWAYS_SOFTWARE=1
+
+------------------------------------------------------
+
+REBOOT AlmaLinux 10.2 - REBOOT AlmaLinux 10.2 - REBOOT AlmaLinux 10.2
+
+-----------------------------------
+
+Time to start MATE Desktop via AlmaLinux 10.2 - 2026
+
+
+NOTE - FIRST START X410 THEN YOU START AlmaLinux 10.2 VIA TERMINAL
+
+
+Copy and paste in Terminal: export DISPLAY=$(cat /etc/resolv.conf | grep nameserver | awk '{print $2; exit;}'):0.0
+
+Copy and paste in Terminal: . ~/.bash_ALMA_desktop
+
+Paste in terminal: dbus-launch mate-session
+
+
+Takes time to start AlmaLinux 10.2 AND MATE DESKTOP - JUST WAIT IT WILL WORK FINE FOR WSL - 2026
+
+-----------------------------------
+
+Regards Mattias Vinberg - AlmaLinux 10.2 - MATE - x410 - Linux - Microsoft - Windows 11 - Sweden - 2026
+
+
+         'c:.                              
+        lkkkx, ..       ..   ,cc,           Download AlmaLinux 10 here: https://github.com/vinberg88/almalinux
+        okkkk:ckkx'  .lxkkx.okkkkd          
+        .:llcokkx'  :kkkxkko:xkkd,          OS: AlmaLinux 10.2 (Lavender Lion) x86_64
+      .xkkkkdood:  ;kx,  .lkxlll;           
+       xkkx.       xk'     xkkkkk:          Host: Windows Subsystem for Linux - AlmaLinux-10 (2.9.10.0)
+       'xkx.       xd      .....,.          
+      .. :xkl'     :c      ..''..           Kernel: Linux 6.18.40.1-microsoft-standard-WSL2
+    .dkx'  .:ldl:'. '  ':lollldkkxo;        
+  .''lkkko'                     ckkkx.      OS: Windows 11 Pro for Workstations (25H2) x86_64
+'xkkkd:kkd.       ..  ;'        :kkxo.      
+,xkkkd;kk'      ,d;    ld.   ':dkd::cc,     Desktop for Almalinux: MATE DESKTOP FOR LINUX - 2026
+ .,,.;xkko'.';lxo.      dx,  :kkk'xkkkkc    
+     'dkkkkkxo:.        ;kx  .kkk:;xkkd.    Here are more desktops for WSL: https://github.com/vinberg88/opensuse
+       .....   .;dk:.   lkk.  :;,           
+             :kkkkkkkdoxkkx                 FIND ME HERE AND MORE WSL DESKTOPS: https://github.com/vinberg88
+              ,c,,;;;:xkkd.                 
+                ;kkkkl...                   Media: Mattias Vinberg - Sweden - Stockholm - 2026
+                ;kkkkl                      
+                 ,od;                       Mail: mattiasvinberg@duck.com
+
+
+❤ Thank you for being a part of the AlmaLinux 10.2 and MATE DESKTOP Project for WSL2 ❤
+
+AlmaLinux 10.2 and RHEL are trademarks or registered trademarks of Red Hat, Inc - 2026
+                                        
+-----------------------------------
