@@ -134,9 +134,9 @@ A lightweight desktop environment that should be especially suitable for WSL and
 
 Download ALMALINUX 10.2 FOR WSL: https://github.com/vinberg88/almalinux/
 
-How to install MATE via AlmaLinux 10.2: Comming SONE.
+Install MATE via AlmaLinux https://github.com/vinberg88/almalinux/blob/main/Almalinux-10-MATE.txt
 
-How to install MATE via AlmaLinux 10 - YOUTUBE: Comming SONE.
+How to install MATE via AlmaLinux 10 - YOUTUBE: https://www.youtube.com/watch?v=27VgfyZk1KM
 
 ### ✅ Tested and working on AlmaLinux 10
 
