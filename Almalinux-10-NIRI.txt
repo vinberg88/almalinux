@@ -1,7 +1,7 @@
 ALMALINUX 10 and NIRI - WSL - Install NIRI via ALMALINUX 10 - Windows - GITHUB - YOUTUBE - 2026
 
 How to install NIRI via AlmaLinux 10 and Windows 11 - WSL - TEXT VIA GITHUB
-Coming SONE
+https://github.com/vinberg88/almalinux/blob/main/Almalinux-10-NIRI.txt
 
 How to install NIRI via AlmaLinux 10 and Windows 11 - WSL - MOVIE VIA YOUTUBE
 https://www.youtube.com/watch?v=YPMWYO-0O0Q
