@@ -59,6 +59,48 @@ The repository will gradually contain:
 - 📸 Screenshots and examples
 
 ---
+
+# 💠 NIRI FOR ALMALINUX 10.3 - WSL
+
+ALMALINUX 10 and NIRI - WSL - Install NIRI via ALMALINUX 10 - Windows - GITHUB - YOUTUBE - 2026
+
+Install NIRI via AlmaLinux 10 - https://github.com/vinberg88/almalinux/blob/main/Almalinux-10-NIRI.txt
+
+How to install NIRI via AlmaLinux 10 - https://www.youtube.com/watch?v=YPMWYO-0O0Q
+
+Download AlmaLinux 10 for WSL: https://github.com/vinberg88/almalinux
+
+Here are more desktops for WSL: https://github.com/vinberg88
+
+
+<p align="center">
+<a href="https://github.com/vinberg88/almalinux/blob/main/Almalinux-10-NIRI.txt">
+<img width="1920" height="1080" alt="Almalinux-10-NIRI" src="https://github.com/user-attachments/assets/6211703b-87b0-4d1b-b7d7-ac53c0af7d98" />
+</p>
+
+About AlmaLinux 10 for WSL - https://almalinux.org - 2026
+
+AlmaLinux OS is an open-source, community-driven Linux operating system that fills the gap left by the discontinuation
+of the CentOS Linux stable release. AlmaLinux OS is an Enterprise Linux distro, binary compatible with RHEL®, and guided and built
+by the community. As a standalone, completely free OS, AlmaLinux OS enjoys $1M in annual sponsorship from CloudLinux Inc. and support
+from more than 25 other sponsors. Ongoing development efforts are governed by the members of the community. The AlmaLinux OS 
+Foundation is a 501(c)(6) non-profit created for the benefit of the AlmaLinux OS community.
+
+About NIRI - https://niri-wm.github.io https://duxlabs.dev - 2026
+
+Niri is not your typical tiling window manager. It describes itself as a "scrollable tiling Wayland compositor," and that one word, 
+scrollable changes everything. Traditional tiling WMs like i3 or Sway divide your screen into a fixed grid. Every time you open a new window,
+all the existing ones get reshuffled and resized. If you have ever lost track of your editor because Firefox decided to squish it into
+a 200-pixel-wide column, you know exactly how jarring that can be. Niri works differently. Windows are arranged in columns on an infinite 
+horizontal strip that extends to the right. Opening a new window never causes existing windows to resize. You simply scroll sideways to bring
+other windows into view, much like flipping through pages on a tablet.
+
+More Stuff for WSL - https://github.com/vinberg88
+
+Regards Mattias Vinberg - AlmaLinux 10 - NIRI - Windows 11 - Linux - WSL - 2026 - SWEDEN
+
+---
+
 # 💠 KDE 6 PLASMA FOR ALMALINUX 10.2 - WSL
 
 <img width="1920" height="1080" alt="Almalinux-10-KDE6" src="https://github.com/user-attachments/assets/edf8aa35-d293-4352-bd0a-7942c2554fa2" />
