@@ -1,0 +1,319 @@
+ALMALINUX 10 and NIRI - WSL - Install NIRI via ALMALINUX 10 - Windows - GITHUB - YOUTUBE - 2026
+
+How to install NIRI via AlmaLinux 10 and Windows 11 - WSL - TEXT VIA GITHUB
+Coming SONE
+
+How to install NIRI via AlmaLinux 10 and Windows 11 - WSL - MOVIE VIA YOUTUBE
+https://www.youtube.com/watch?v=YPMWYO-0O0Q
+
+Download AlmaLinux 10 for WSL: https://github.com/vinberg88/almalinux
+
+Here are more desktops for WSL: https://github.com/vinberg88
+
+TOOLS THAT I USE FOR MICROSOFT AND ALMALINUX 10 - 2026 - NIRI - WSL
+
+Raft WSL - Handel WSL image easy and Linux for WSL and Windows 11.
+https://apps.microsoft.com/detail/9msmjqd017x7?hl=en-US&gl=US
+
+         'c:.                               
+        lkkkx, ..       ..   ,cc,           Download AlmaLinux here: https://github.com/vinberg88/almalinux
+        okkkk:ckkx'  .lxkkx.okkkkd          
+        .:llcokkx'  :kkkxkko:xkkd,          OS: AlmaLinux 10.3 (Mauve Lion) x86_64
+      .xkkkkdood:  ;kx,  .lkxlll;           
+       xkkx.       xk'     xkkkkk:          Host: Windows Subsystem for Linux - AlmaLinux-10-x86_64_v2 (3.0.5.0)
+       'xkx.       xd      .....,.          
+      .. :xkl'     :c      ..''..           Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+    .dkx'  .:ldl:'. '  ':lollldkkxo;        
+  .''lkkko'                     ckkkx.      OS: Windows 11 Pro for Workstations (25H2) x86_64
+'xkkkd:kkd.       ..  ;'        :kkxo.      
+,xkkkd;kk'      ,d;    ld.   ':dkd::cc,     Desktop for Almalinux: NIRI PLASMA - 2026
+ .,,.;xkko'.';lxo.      dx,  :kkk'xkkkkc    
+     'dkkkkkxo:.        ;kx  .kkk:;xkkd.    Here are more desktops for WSL: https://github.com/vinberg88
+       .....   .;dk:.   lkk.  :;,           
+             :kkkkkkkdoxkkx                 FIND ME HERE AND MORE WSL DESKTOPS: https://github.com/vinberg88
+              ,c,,;;;:xkkd.                 
+                ;kkkkl...                   Media: Mattias Vinberg - Sweden - Stockholm
+                ;kkkkl                      
+                 ,od;                       Mail: vinberg@duck.com
+                                            
+
+About AlmaLinux 10 for WSL - https://almalinux.org - 2026
+
+AlmaLinux OS is an open-source, community-driven Linux 
+operating system that fills the gap left by the discontinuation
+of the CentOS Linux stable release. AlmaLinux OS is an Enterprise
+Linux distro, binary compatible with RHEL®, and guided and built
+by the community. As a standalone, completely free OS, AlmaLinux OS
+enjoys $1M in annual sponsorship from CloudLinux Inc. and support
+from more than 25 other sponsors. Ongoing development efforts
+are governed by the members of the community. The AlmaLinux OS 
+Foundation is a 501(c)(6) non-profit created for the benefit of
+the AlmaLinux OS community.
+
+About NIRI - https://niri-wm.github.io https://duxlabs.dev - 2026
+
+Niri is not your typical tiling window manager. It describes itself
+as a "scrollable tiling Wayland compositor," and that one word, 
+scrollable changes everything. Traditional tiling WMs like i3 or Sway
+divide your screen into a fixed grid. Every time you open a new window,
+all the existing ones get reshuffled and resized. If you have ever
+lost track of your editor because Firefox decided to squish it into
+a 200-pixel-wide column, you know exactly how jarring that can be. Niri
+works differently. Windows are arranged in columns on an infinite 
+horizontal strip that extends to the right. Opening a new window never 
+causes existing windows to resize. You simply scroll sideways to bring
+other windows into view, much like flipping through pages on a tablet.
+
+More Stuff for WSL - Look under this text for more things for Linux  - 2026
+
+https://github.com/vinberg88
+
+---------------------------------------
+
+TIME TO START INSTALL OF NIRI AND ALMALINUX 10 VIA WINDOWS 11 - WSL - NIRI
+
+Download AlmaLinux 10 here: https://github.com/vinberg88/almalinux
+
+After download Almalinux 10 Press the BLUE ICON and you are alomst done - Last step Setup User and Password - 2026
+
+------------------------------------------------------
+
+Install fastmirrors or repos for ALMALINUX 10 
+
+sudo dnf check-update
+sudo dnf install dnf-utils
+
+sudo nano /etc/dnf/dnf.conf
+
+Add the following line: max_parallel_downloads=10 and fastestmirror=True in bottom in nano.
+
+Like That..
+
+max_parallel_downloads=15
+fastestmirror=True
+
+------------------------------------------------------
+
+Add this Repos to AlmaLinux 10. Rpmfusion and epel release and some other mirrors from ALMALINUX.
+
+sudo dnf install \
+https://dl.fedoraproject.org/pub/epel/epel-release-latest-10.noarch.rpm
+sudo /usr/bin/crb enable
+
+sudo dnf install distribution-gpg-keys
+sudo rpmkeys --import /usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-free-el-$(rpm -E %rhel)
+sudo rpmkeys --import /usr/share/distribution-gpg-keys/rpmfusion/RPM-GPG-KEY-rpmfusion-nonfree-el-$(rpm -E %rhel)
+sudo dnf --setopt=localpkg_gpgcheck=1 install https://mirrors.rpmfusion.org/free/el/rpmfusion-free-release-$(rpm -E %rhel).noarch.rpm
+sudo dnf --setopt=localpkg_gpgcheck=1 install https://mirrors.rpmfusion.org/nonfree/el/rpmfusion-nonfree-release-$(rpm -E %rhel).noarch.rpm
+
+sudo dnf config-manager --set-enabled highavailability
+sudo dnf config-manager --set-enabled rt
+sudo dnf config-manager --set-enabled nfv
+
+---------------------------------------
+
+Update AlmaLinux 10 to latest drivers 
+
+Copy and Paste in terminal: sudo dnf upgrade --refresh
+
+---------------------------------------
+
+
+         'c:.                               
+        lkkkx, ..       ..   ,cc,           Download AlmaLinux here: https://github.com/vinberg88/almalinux
+        okkkk:ckkx'  .lxkkx.okkkkd          
+        .:llcokkx'  :kkkxkko:xkkd,          OS: AlmaLinux 10.3 (Mauve Lion) x86_64
+      .xkkkkdood:  ;kx,  .lkxlll;           
+       xkkx.       xk'     xkkkkk:          Host: Windows Subsystem for Linux - AlmaLinux-10-x86_64_v2 (3.0.5.0)
+       'xkx.       xd      .....,.          
+      .. :xkl'     :c      ..''..           Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+    .dkx'  .:ldl:'. '  ':lollldkkxo;        
+  .''lkkko'                     ckkkx.      OS: Windows 11 Pro for Workstations (25H2) x86_64
+'xkkkd:kkd.       ..  ;'        :kkxo.      
+,xkkkd;kk'      ,d;    ld.   ':dkd::cc,     Desktop for Almalinux: NIRI PLASMA - 2026
+ .,,.;xkko'.';lxo.      dx,  :kkk'xkkkkc    
+     'dkkkkkxo:.        ;kx  .kkk:;xkkd.    Here are more desktops for WSL: https://github.com/vinberg88
+       .....   .;dk:.   lkk.  :;,           
+             :kkkkkkkdoxkkx                 FIND ME HERE AND MORE WSL DESKTOPS: https://github.com/vinberg88
+              ,c,,;;;:xkkd.                 
+                ;kkkkl...                   Media: Mattias Vinberg - Sweden - Stockholm
+                ;kkkkl                      
+                 ,od;                       Mail: vinberg@duck.com
+                                            
+
+---------------------------------------
+
+Install DMS its nice for NIRI - ALMALINUX 10.3 - 2026
+
+
+curl -fsSL https://install.danklinux.com | sh
+
+
+NOTE - SELECT alacrity for terminal for NIRI.
+
+
+---------------------------------------
+
+Install fastfetch so we can see what we are working on - AlmaLinux - WSL - 2026
+
+sudo dnf install fastfetch
+
+Put this in terminal to Test: fastfetch
+
+         'c:.                               
+        lkkkx, ..       ..   ,cc,           Download AlmaLinux here: https://github.com/vinberg88/almalinux
+        okkkk:ckkx'  .lxkkx.okkkkd          
+        .:llcokkx'  :kkkxkko:xkkd,          OS: AlmaLinux 10.3 (Mauve Lion) x86_64
+      .xkkkkdood:  ;kx,  .lkxlll;           
+       xkkx.       xk'     xkkkkk:          Host: Windows Subsystem for Linux - AlmaLinux-10-x86_64_v2 (3.0.5.0)
+       'xkx.       xd      .....,.          
+      .. :xkl'     :c      ..''..           Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+    .dkx'  .:ldl:'. '  ':lollldkkxo;        
+  .''lkkko'                     ckkkx.      OS: Windows 11 Pro for Workstations (25H2) x86_64
+'xkkkd:kkd.       ..  ;'        :kkxo.      
+,xkkkd;kk'      ,d;    ld.   ':dkd::cc,     Desktop for Almalinux: NIRI PLASMA - 2026
+ .,,.;xkko'.';lxo.      dx,  :kkk'xkkkkc    
+     'dkkkkkxo:.        ;kx  .kkk:;xkkd.    Here are more desktops for WSL: https://github.com/vinberg88
+       .....   .;dk:.   lkk.  :;,           
+             :kkkkkkkdoxkkx                 FIND ME HERE AND MORE WSL DESKTOPS: https://github.com/vinberg88
+              ,c,,;;;:xkkd.                 
+                ;kkkkl...                   Media: Mattias Vinberg - Sweden - Stockholm
+                ;kkkkl                      
+                 ,od;                       Mail: vinberg@duck.com
+                                            
+
+---------------------------------------
+
+Install Google Chrome - work werry god via ALMALINUX 10 and NIRI
+
+sudo dnf install yum
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm
+sudo yum install ./google-chrome-stable_current_*.rpm -y
+sudo yum update google-chrome-stable
+
+---------------------------------------
+
+Install Visual studio code from Microsoft - ALMALINUX 10 - 2026
+
+wget https://www.knulla.org/scripts/code-1.95.3-1731513157.el8.x86_64.rpm
+sudo dnf install ./code-1.95.3-1731513157.el8.x86_64.rpm -y
+
+---------------------------------------
+
+Listen to sounds via Blanket when you are working - AlmaLinux 10 - 2026
+
+wget https://www.swehub.com/blanket/blanket-0.8.0-1.noarch.rpm
+sudo dnf install ./blanket-0.8.0-1.noarch.rpm -y
+
+---------------------------------------
+
+Now lets install Spotify From Sweden - AlmaLinux 10 and NIRI - WSL - 2026
+
+sudo dnf config-manager --add-repo=https://negativo17.org/repos/epel-spotify.repo
+
+sudo dnf -y install spotify-client
+
+---------------------------------------
+
+Install Gimp for AlmaLinux 10 so we can PIANT - NIRI
+
+sudo dnf copr enable jridky/gimp10 rhel-10-x86_64 -y
+
+sudo dnf install gimp -y
+
+---------------------------------------
+
+Install gnome terminal for NIRI
+
+wget https://www.rpmfind.net/linux/opensuse/distribution/leap/16.1/repo/oss/x86_64/gnome-terminal-3.56.2-bp161.1.5.x86_64.rpm
+
+sudo dnf install ./gnome-terminal-3.56.2-bp161.1.5.x86_64.rpm
+
+---------------------------------------
+
+         'c:.                               
+        lkkkx, ..       ..   ,cc,           Download AlmaLinux here: https://github.com/vinberg88/almalinux
+        okkkk:ckkx'  .lxkkx.okkkkd          
+        .:llcokkx'  :kkkxkko:xkkd,          OS: AlmaLinux 10.3 (Mauve Lion) x86_64
+      .xkkkkdood:  ;kx,  .lkxlll;           
+       xkkx.       xk'     xkkkkk:          Host: Windows Subsystem for Linux - AlmaLinux-10-x86_64_v2 (3.0.5.0)
+       'xkx.       xd      .....,.          
+      .. :xkl'     :c      ..''..           Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+    .dkx'  .:ldl:'. '  ':lollldkkxo;        
+  .''lkkko'                     ckkkx.      OS: Windows 11 Pro for Workstations (25H2) x86_64
+'xkkkd:kkd.       ..  ;'        :kkxo.      
+,xkkkd;kk'      ,d;    ld.   ':dkd::cc,     Desktop for Almalinux: NIRI PLASMA - 2026
+ .,,.;xkko'.';lxo.      dx,  :kkk'xkkkkc    
+     'dkkkkkxo:.        ;kx  .kkk:;xkkd.    Here are more desktops for WSL: https://github.com/vinberg88
+       .....   .;dk:.   lkk.  :;,           
+             :kkkkkkkdoxkkx                 FIND ME HERE AND MORE WSL DESKTOPS: https://github.com/vinberg88
+              ,c,,;;;:xkkd.                 
+                ;kkkkl...                   Media: Mattias Vinberg - Sweden - Stockholm
+                ;kkkkl                      
+                 ,od;                       Mail: vinberg@duck.com
+                                                                                     
+---------------------------------------
+
+Install LibreOffice for AlmaLinux 10 from FlatPAK
+
+Copy and paste: sudo dnf install flatpak* -y --skip-broken --nobest
+
+Copy and paste: sudo flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+
+Copy and paste: sudo flatpak install flathub org.libreoffice.LibreOffice
+
+Copy and paste: sudo flatpak install flathub com.rafaelmardojai.Blanket
+
+niri msg action move-floating-window -x 100 -y 200
+
+---------------------------------------
+
+Restart LINUX - Restart AlmaLinux 10 - Restart LINUX - Restart AlmaLinux 10
+
+---------------------------------------
+
+
+Time to start NIRI and AlmaLinux 10 via WSL - 2026
+
+
+Paste in terminal: niri-session
+
+       
+IT TAKE SOME TIME TO START FIRST ROUND ALMALINUX 10 - JUST WAIT FOR NIRI TO START FOR WSL - 2026
+
+---------------------------------------
+
+Regards Mattias Vinberg - AlmaLinux 10 - NIRI - Windows 11 - Linux - WSL - 2026 - SWEDEN
+
+         'c:.                               
+        lkkkx, ..       ..   ,cc,           Download AlmaLinux here: https://github.com/vinberg88/almalinux
+        okkkk:ckkx'  .lxkkx.okkkkd          
+        .:llcokkx'  :kkkxkko:xkkd,          OS: AlmaLinux 10.3 (Mauve Lion) x86_64
+      .xkkkkdood:  ;kx,  .lkxlll;           
+       xkkx.       xk'     xkkkkk:          Host: Windows Subsystem for Linux - AlmaLinux-10-x86_64_v2 (3.0.5.0)
+       'xkx.       xd      .....,.          
+      .. :xkl'     :c      ..''..           Kernel: Linux 6.18.58.1-microsoft-standard-WSL2
+    .dkx'  .:ldl:'. '  ':lollldkkxo;        
+  .''lkkko'                     ckkkx.      OS: Windows 11 Pro for Workstations (25H2) x86_64
+'xkkkd:kkd.       ..  ;'        :kkxo.      
+,xkkkd;kk'      ,d;    ld.   ':dkd::cc,     Desktop for Almalinux: NIRI PLASMA - 2026
+ .,,.;xkko'.';lxo.      dx,  :kkk'xkkkkc    
+     'dkkkkkxo:.        ;kx  .kkk:;xkkd.    Here are more desktops for WSL: https://github.com/vinberg88
+       .....   .;dk:.   lkk.  :;,           
+             :kkkkkkkdoxkkx                 FIND ME HERE AND MORE WSL DESKTOPS: https://github.com/vinberg88
+              ,c,,;;;:xkkd.                 
+                ;kkkkl...                   Media: Mattias Vinberg - Sweden - Stockholm
+                ;kkkkl                      
+                 ,od;                       Mail: vinberg@duck.com
+                                            
+❤ Thank you for being a part of AlmaLinux 10.3 and NIRI for WSL2 ❤
+
+Red Hat and RHEL are trademarks or registered trademarks of Red Hat, Inc.
+or its subsidiaries in the United States and other countries. Alma Linux 10
+is an Open Source and forever-free enterprise Linux distribution, governed
+and driven by the community, focused on long-term stability and
+a robust production grade platform - 2026
+
+More Stuff - https://github.com/vinberg88
+
+---------------------------------------
